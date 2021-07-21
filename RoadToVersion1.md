@@ -19,6 +19,7 @@ Passes build / CI on all platforms:
 
 Accuracy updates (check against latest documentation on NESDev Wiki)
 * [ ] 2A03
+* [ ] FDS
 * [ ] MMC5
 * [ ] Namco 163
 * [ ] Sunsoft 5B
@@ -27,6 +28,7 @@ Accuracy updates (check against latest documentation on NESDev Wiki)
 
 Save state functionality
 * [ ] 2A03
+* [ ] FDS
 * [ ] MMC5
 * [ ] Namco 163
 * [ ] Sunsoft 5B
